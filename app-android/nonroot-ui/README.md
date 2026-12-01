@@ -1,6 +1,6 @@
-# OneOS UI Studio (non-root companion)
+# EightOS (non-root UI companion)
 
-OneOS UI Studio provides seven selectable, app-level visual profiles:
+EightOS provides eight selectable, app-level visual profiles:
 
 - NothingOS-inspired
 - HyperOS-inspired
@@ -9,18 +9,19 @@ OneOS UI Studio provides seven selectable, app-level visual profiles:
 - OxygenOS-inspired
 - ColorOS-inspired
 - iOS-inspired
+- One UI-inspired
 
-These are original OneOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of vendors' proprietary system components.
+These are original EightOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of vendors' proprietary system components.
 
 ## Current features
 
-- Seven-profile selector with profile-specific colours, surfaces, corner treatments and previews.
+- Eight-profile selector with profile-specific colours, surfaces, corner treatments and previews.
 - Persistent profile selection.
 - Profile-aware draggable floating control panel.
 - Profile-aware full-screen lock-screen concept preview with a live clock, date and distinct widget/card arrangements.
 - Shortcuts to Wi-Fi, Bluetooth, display, sound and Android settings pages.
 - Optional notification-access integration that displays the active-notification count.
-- Quick Settings tile that opens the OneOS UI Studio dashboard.
+- Quick Settings tile that opens the EightOS dashboard.
 - No root shell, boot-image changes, or firmware modifications.
 
 ## Build
@@ -35,7 +36,7 @@ APK output:
 
 `nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk`
 
-The GitHub Actions workflow `.github/workflows/build-nonroot-ui.yml` builds this module and uploads an artifact named `OneOS-UI-debug-apk`.
+The GitHub Actions workflow `.github/workflows/build-nonroot-ui.yml` builds this module and uploads an artifact named `EightOS-debug-apk`.
 
 ## Permissions
 
