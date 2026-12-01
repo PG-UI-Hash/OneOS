@@ -61,7 +61,7 @@ class FloatingPanelService : Service() {
         var startY = 0f
         var initialX = 0
         var initialY = 0
-        container.setOnTouchListener { _, event ->
+        heading.setOnTouchListener { _, event ->
             when (event.action) {
                 MotionEvent.ACTION_DOWN -> {
                     startX = event.rawX; startY = event.rawY
