@@ -26,7 +26,8 @@ object UiProfiles {
         UiProfile("pixel", "PixelOS", "Material-inspired / adaptive colour", Color.rgb(25,27,36), Color.rgb(47,51,65), Color.rgb(190,180,255), 28),
         UiProfile("origin", "OriginOS", "Layered cards / widget-led layout", Color.rgb(17,25,38), Color.rgb(35,52,72), Color.rgb(105,210,195), 22),
         UiProfile("oxygen", "OxygenOS", "Clean spacing / crisp contrast", Color.rgb(15,19,27), Color.rgb(35,43,57), Color.rgb(235,85,75), 16),
-        UiProfile("color", "ColorOS", "Soft colour / rounded surfaces", Color.rgb(27,20,35), Color.rgb(49,37,61), Color.rgb(205,145,255), 26)
+        UiProfile("color", "ColorOS", "Soft colour / rounded surfaces", Color.rgb(27,20,35), Color.rgb(49,37,61), Color.rgb(205,145,255), 26),
+        UiProfile("ios", "iOS", "Cupertino-inspired / translucent glass / widgets", Color.rgb(17,25,42), Color.rgb(42,57,78), Color.rgb(130,190,255), 30)
     )
 
     fun get(context: android.content.Context): UiProfile {
@@ -94,6 +95,12 @@ class MainActivity : Activity() {
             page.addView(tile, lp)
         }
 
+        page.addView(section("LOCK SCREEN EXPERIENCE", profile.accent))
+        page.addView(label("Preview a lock-screen design inspired by the selected profile. This is an in-app preview and does not replace Android's secure keyguard.", 13f, muted(), false))
+        page.addView(action("Preview ${profile.name} lock screen", profile) {
+            startActivity(Intent(this, LockScreenPreviewActivity::class.java))
+        })
+
         page.addView(section("FLOATING SYSTEM UI", profile.accent))
         page.addView(label("Open a movable panel styled with the selected profile. It includes shortcuts to Android settings and an optional notification count.", 13f, muted(), false))
         page.addView(action("Launch floating panel", profile) { launchFloatingPanel() })
@@ -105,10 +112,10 @@ class MainActivity : Activity() {
         })
         page.addView(section("WHAT THIS APP CAN AND CANNOT DO", profile.accent))
         page.addView(label(
-            "OneOS creates six app-level visual experiences. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS or ColorOS ROMs. Without system privileges, Android does not let a normal app replace Samsung System UI, the secure lock screen, or the native notification shade. Floating panels are overlays, not system replacements.",
+            "OneOS creates seven app-level visual experiences. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS, ColorOS or iOS operating systems. Without system privileges, Android does not let a normal app replace Samsung System UI, the secure lock screen, or the native notification shade. Floating panels are overlays, not system replacements.",
             12f, muted(), false
         ))
-        page.addView(label("ONEOS UI  •  NON-ROOT  •  SIX PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
+        page.addView(label("ONEOS UI  •  NON-ROOT  •  SEVEN PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
             gravity = Gravity.CENTER
             setPadding(0, dp(28), 0, 0)
         })
