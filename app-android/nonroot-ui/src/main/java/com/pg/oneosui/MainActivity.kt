@@ -28,7 +28,8 @@ object UiProfiles {
         UiProfile("oxygen", "OxygenOS", "Clean spacing / crisp contrast", Color.rgb(15,19,27), Color.rgb(35,43,57), Color.rgb(235,85,75), 16),
         UiProfile("color", "ColorOS", "Soft colour / rounded surfaces", Color.rgb(27,20,35), Color.rgb(49,37,61), Color.rgb(205,145,255), 26),
         UiProfile("ios", "iOS", "Cupertino-inspired / translucent glass / widgets", Color.rgb(17,25,42), Color.rgb(42,57,78), Color.rgb(130,190,255), 30),
-        UiProfile("oneui", "One UI", "Samsung-inspired / calm spacing / rounded panels", Color.rgb(13,22,39), Color.rgb(31,47,70), Color.rgb(115,180,255), 25)
+        UiProfile("oneui", "One UI", "Samsung-inspired / calm spacing / rounded panels", Color.rgb(13,22,39), Color.rgb(31,47,70), Color.rgb(115,180,255), 25),
+        UiProfile("original", "Original", "Return EightOS to the Galaxy's original Samsung-style look", Color.rgb(18,24,34), Color.rgb(38,48,64), Color.rgb(125,185,255), 22)
     )
 
     fun get(context: android.content.Context): UiProfile {
@@ -61,7 +62,7 @@ class MainActivity : Activity() {
         page.addView(label("Eight interfaces.\nOne Android phone.", 32f, Color.WHITE, true).apply {
             setPadding(0, dp(17), 0, dp(8))
         })
-        page.addView(label("Pick a visual profile. Your device's installed operating system remains unchanged.", 14f, muted(), false))
+        page.addView(label("Pick a visual profile. Original restores EightOS to a Samsung-style look; your installed operating system remains unchanged.", 14f, muted(), false))
         page.addView(section("ACTIVE PROFILE", profile.accent))
         page.addView(profilePreview(profile))
         page.addView(section("CHOOSE YOUR INTERFACE", profile.accent))
@@ -113,10 +114,10 @@ class MainActivity : Activity() {
         })
         page.addView(section("WHAT THIS APP CAN AND CANNOT DO", profile.accent))
         page.addView(label(
-            "EightOS creates eight app-level visual experiences. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS, ColorOS, iOS or One UI operating systems. Without system privileges, Android does not let a normal app replace Samsung System UI, the secure lock screen, or the native notification shade. Floating panels are overlays, not system replacements.",
+            "EightOS provides nine app-level visual profiles, including Original, which returns the app's appearance to a Samsung-style Galaxy profile. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS, ColorOS, iOS or One UI operating systems. Android's native Samsung System UI, secure lock screen and notification shade remain unchanged. Floating panels are overlays, not system replacements.",
             12f, muted(), false
         ))
-        page.addView(label("EIGHTOS  •  NON-ROOT  •  EIGHT PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
+        page.addView(label("EIGHTOS  •  NON-ROOT  •  NINE PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
             gravity = Gravity.CENTER
             setPadding(0, dp(28), 0, 0)
         })
