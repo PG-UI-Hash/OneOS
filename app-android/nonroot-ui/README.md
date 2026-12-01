@@ -13,6 +13,8 @@ EightOS provides eight selectable, app-level visual profiles:
 
 These are original EightOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of vendors' proprietary system components.
 
+<p align="right"><sub>By Pratham Tech</sub></p>
+
 ## Current features
 
 - Eight-profile selector with profile-specific colours, surfaces, corner treatments and previews.
