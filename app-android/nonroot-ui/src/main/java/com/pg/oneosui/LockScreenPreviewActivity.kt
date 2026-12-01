@@ -30,7 +30,7 @@ class LockScreenPreviewActivity : Activity() {
         }
 
         root.addView(TextView(this).apply {
-            text = "ONEOS  /  ${profile.name.uppercase()} LOCK SCREEN"
+            text = "EIGHTOS  /  ${profile.name.uppercase()} LOCK SCREEN"
             textSize = 10f
             letterSpacing = 0.16f
             setTextColor(profile.accent)
@@ -83,6 +83,11 @@ class LockScreenPreviewActivity : Activity() {
             "origin" -> {
                 root.addView(widgetCard("LIVE WIDGET", "22°  Clear", "Layered information card", profile))
                 root.addView(widgetCard("DAILY OVERVIEW", "No events scheduled", "Widget-led lock screen concept", profile))
+            }
+            "oneui" -> {
+                root.addView(widgetCard("NOW BAR", "Music  •  Timer  •  Connected devices", "One UI-inspired glanceable status", profile))
+                root.addView(widgetCard("WIDGETS", "Weather 22°  •  Calendar", "Rounded Samsung-style information cards", profile))
+                root.addView(widgetCard("SHORTCUTS", "Phone  •  Camera", "Clean, spacious lock-screen layout", profile))
             }
             "oxygen" -> {
                 root.addView(widgetCard("WEATHER", "22°  Clear", "Simple, high-contrast information", profile))
