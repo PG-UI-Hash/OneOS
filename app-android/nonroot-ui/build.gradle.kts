@@ -3,7 +3,7 @@ plugins {
 }
 android {
     namespace = "com.pg.oneosui"
-    compileSdk { version = release(37) }
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.pg.oneosui"
         minSdk = 26
