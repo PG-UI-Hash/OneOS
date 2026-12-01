@@ -1,6 +1,6 @@
 # EightOS (non-root UI companion)
 
-EightOS provides eight selectable, app-level visual profiles:
+EightOS provides nine selectable, app-level visual profiles:
 
 - NothingOS-inspired
 - HyperOS-inspired
@@ -10,6 +10,7 @@ EightOS provides eight selectable, app-level visual profiles:
 - ColorOS-inspired
 - iOS-inspired
 - One UI-inspired
+- Original Galaxy / Samsung-style profile for returning EightOS to its stock-inspired appearance
 
 These are original EightOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of vendors' proprietary system components.
 
@@ -17,7 +18,7 @@ These are original EightOS-created experiences inspired by the visual languages 
 
 ## Current features
 
-- Eight-profile selector with profile-specific colours, surfaces, corner treatments and previews.
+- Nine-profile selector with profile-specific colours, surfaces, corner treatments and previews.
 - Persistent profile selection.
 - Profile-aware draggable floating control panel.
 - Profile-aware full-screen lock-screen concept preview with a live clock, date and distinct widget/card arrangements.
