@@ -145,7 +145,7 @@ class MainActivity : Activity() {
         addView(label("Tuesday  •  Wi-Fi connected  •  82% battery", 11f, muted(), false).apply {
             setPadding(0, dp(3), 0, dp(14))
         })
-        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        val row = LinearLayout(this@MainActivity).apply { orientation = LinearLayout.HORIZONTAL }
         listOf("Internet", "Bluetooth", "Focus").forEach { value ->
             val chip = label(value, 11f, Color.WHITE, true).apply {
                 gravity = Gravity.CENTER
