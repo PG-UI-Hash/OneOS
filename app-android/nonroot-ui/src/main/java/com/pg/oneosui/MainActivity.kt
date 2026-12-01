@@ -51,8 +51,8 @@ class MainActivity : Activity() {
         root.addView(section("QUICK ACCESS"))
         val quickCard = card()
         quickCard.addView(text("Add the OneOS UI tile from your Quick Settings editor to open this dashboard quickly.", 13f, 0xFFB8BDB2.toInt(), false))
-        quickCard.addView(action("Open Quick Settings settings") {
-            startActivity(Intent(Settings.ACTION_QUICK_SETTINGS_SETTINGS))
+        quickCard.addView(action("Open system settings") {
+            startActivity(Intent(Settings.ACTION_SETTINGS))
         })
         root.addView(quickCard)
         root.addView(section("BOUNDARIES"))
