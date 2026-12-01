@@ -41,6 +41,8 @@ dependencyResolutionManagement {
 rootProject.name = "OneOS"
 
 include(":app")
+// Non-root SystemUI-style companion app; independent of the guest OS engine.
+include(":nonroot-ui")
 // OneOS inside the guest: "Back to One UI" (guest/build.gradle.kts).
 include(":guest")
 include(":core:model")
