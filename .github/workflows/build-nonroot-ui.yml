@@ -1,4 +1,4 @@
-name: Build OneOS UI APK
+name: Build EightOS APK
 
 on:
   push:
@@ -34,7 +34,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build non-root OneOS UI
+    name: Build non-root EightOS
     runs-on: ubuntu-latest
     steps:
       - name: Check out source
@@ -66,7 +66,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: OneOS-UI-debug-apk
+          name: EightOS-debug-apk
           path: app-android/nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk
           if-no-files-found: error
           retention-days: 30
