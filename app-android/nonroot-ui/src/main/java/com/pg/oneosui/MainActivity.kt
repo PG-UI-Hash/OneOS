@@ -57,7 +57,7 @@ class MainActivity : Activity() {
             setBackgroundColor(profile.background)
         }
         page.addView(label("ONEOS  /  UI STUDIO", 11f, profile.accent, true))
-        page.addView(label("Six interfaces.\nOne Android phone.", 32f, Color.WHITE, true).apply {
+        page.addView(label("Seven interfaces.\nOne Android phone.", 32f, Color.WHITE, true).apply {
             setPadding(0, dp(17), 0, dp(8))
         })
         page.addView(label("Pick a visual profile. Your device's installed operating system remains unchanged.", 14f, muted(), false))
