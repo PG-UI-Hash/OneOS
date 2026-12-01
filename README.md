@@ -5,11 +5,11 @@
 
 <p align="center">
   <img alt="EightOS" src="https://img.shields.io/badge/EightOS-Non--root%20UI-536DFE?style=flat-square">
-  <img alt="Profiles" src="https://img.shields.io/badge/Profiles-8-64748B?style=flat-square">
+  <img alt="Profiles" src="https://img.shields.io/badge/Profiles-9-64748B?style=flat-square">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square">
 </p>
 
-**EightOS** is an experimental Android UI companion that brings eight visual styles together in one app. Choose a profile, preview its interface, open a matching floating panel, and explore a lock-screen design concept without replacing your phone's installed operating system.
+**EightOS** is an experimental Android UI companion that brings nine visual styles together in one app. Choose a profile, preview its interface, open a matching floating panel, and explore a lock-screen design concept without replacing your phone's installed operating system.
 
 <p align="center"><sub>By Pratham Tech</sub></p>
 
@@ -25,12 +25,13 @@
 | ColorOS | Soft colour and rounded surfaces |
 | iOS | Cupertino-inspired glass and widgets |
 | One UI | Samsung-inspired spacing and rounded panels |
+| Original | Returns the EightOS app to a Galaxy / Samsung-style appearance |
 
 These are original EightOS-created interface concepts inspired by the visual languages of the named products. They are **not** official operating systems, ROMs, firmware ports, or implementations of proprietary vendor components.
 
 ## Features
 
-- Eight selectable visual profiles with persistent selection.
+- Nine selectable visual profiles with persistent selection.
 - Profile-aware floating control panel.
 - Profile-specific lock-screen concept previews with a live clock and date.
 - Shortcuts to Android Wi-Fi, Bluetooth, display, sound, and notification settings.
