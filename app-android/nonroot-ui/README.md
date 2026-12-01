@@ -1,6 +1,6 @@
 # OneOS UI Studio (non-root companion)
 
-OneOS UI Studio provides six selectable, app-level visual profiles:
+OneOS UI Studio provides seven selectable, app-level visual profiles:
 
 - NothingOS-inspired
 - HyperOS-inspired
@@ -8,16 +8,18 @@ OneOS UI Studio provides six selectable, app-level visual profiles:
 - OriginOS-inspired
 - OxygenOS-inspired
 - ColorOS-inspired
+- iOS-inspired
 
-These are original OneOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of the vendors' proprietary system components.
+These are original OneOS-created experiences inspired by the visual languages of the named products. They are not official ROMs, ports, firmware packages, or implementations of vendors' proprietary system components.
 
 ## Current features
 
-- Six-profile selector with a profile-specific colour palette, surface treatment, corner radius and preview.
+- Seven-profile selector with profile-specific colours, surfaces, corner treatments and previews.
 - Persistent profile selection.
-- Draggable floating control panel that follows the selected profile.
+- Profile-aware draggable floating control panel.
+- Profile-aware full-screen lock-screen concept preview with a live clock, date and distinct widget/card arrangements.
 - Shortcuts to Wi-Fi, Bluetooth, display, sound and Android settings pages.
-- Optional notification-access integration that displays the current active-notification count.
+- Optional notification-access integration that displays the active-notification count.
 - Quick Settings tile that opens the OneOS UI Studio dashboard.
 - No root shell, boot-image changes, or firmware modifications.
 
@@ -33,12 +35,16 @@ APK output:
 
 `nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk`
 
-The GitHub Actions workflow `.github/workflows/build-nonroot-ui.yml` builds this module on pushes to `nonroot-ui-companion`, pull requests, or manual dispatch. It uploads an artifact named `OneOS-UI-debug-apk`.
+The GitHub Actions workflow `.github/workflows/build-nonroot-ui.yml` builds this module and uploads an artifact named `OneOS-UI-debug-apk`.
 
 ## Permissions
 
 - **Display over other apps:** required only to show the floating panel. The user grants this in Android Settings.
-- **Notification access:** optional. The user grants or revokes it in Android Settings. The app currently displays a notification count, not the full contents of notifications.
+- **Notification access:** optional. The user grants or revokes it in Android Settings. The app currently displays a notification count, not full notification contents.
+
+## Lock-screen limitation
+
+The lock-screen screen in this module is an in-app design preview. A normal non-root Android app cannot replace Android's secure keyguard, control PIN/password/biometric authentication, or safely take over emergency functions and system unlock gestures. The device's real lock screen and authentication remain Android/Samsung-controlled and unchanged. The preview must not be represented as the actual device lock screen.
 
 ## Platform limits
 
