@@ -27,7 +27,8 @@ object UiProfiles {
         UiProfile("origin", "OriginOS", "Layered cards / widget-led layout", Color.rgb(17,25,38), Color.rgb(35,52,72), Color.rgb(105,210,195), 22),
         UiProfile("oxygen", "OxygenOS", "Clean spacing / crisp contrast", Color.rgb(15,19,27), Color.rgb(35,43,57), Color.rgb(235,85,75), 16),
         UiProfile("color", "ColorOS", "Soft colour / rounded surfaces", Color.rgb(27,20,35), Color.rgb(49,37,61), Color.rgb(205,145,255), 26),
-        UiProfile("ios", "iOS", "Cupertino-inspired / translucent glass / widgets", Color.rgb(17,25,42), Color.rgb(42,57,78), Color.rgb(130,190,255), 30)
+        UiProfile("ios", "iOS", "Cupertino-inspired / translucent glass / widgets", Color.rgb(17,25,42), Color.rgb(42,57,78), Color.rgb(130,190,255), 30),
+        UiProfile("oneui", "One UI", "Samsung-inspired / calm spacing / rounded panels", Color.rgb(13,22,39), Color.rgb(31,47,70), Color.rgb(115,180,255), 25)
     )
 
     fun get(context: android.content.Context): UiProfile {
@@ -56,8 +57,8 @@ class MainActivity : Activity() {
             setPadding(dp(22), dp(25), dp(22), dp(28))
             setBackgroundColor(profile.background)
         }
-        page.addView(label("ONEOS  /  UI STUDIO", 11f, profile.accent, true))
-        page.addView(label("Seven interfaces.\nOne Android phone.", 32f, Color.WHITE, true).apply {
+        page.addView(label("EIGHTOS  /  UI STUDIO", 11f, profile.accent, true))
+        page.addView(label("Eight interfaces.\nOne Android phone.", 32f, Color.WHITE, true).apply {
             setPadding(0, dp(17), 0, dp(8))
         })
         page.addView(label("Pick a visual profile. Your device's installed operating system remains unchanged.", 14f, muted(), false))
@@ -79,11 +80,11 @@ class MainActivity : Activity() {
                     render()
                 }
             }
-            val swatch = View(this).apply {
+            val swatch = View(this@MainActivity).apply {
                 background = rounded(item.accent, item.radius / 2, Color.TRANSPARENT, 0)
             }
             tile.addView(swatch, LinearLayout.LayoutParams(dp(9), dp(38)))
-            val labels = LinearLayout(this).apply {
+            val labels = LinearLayout(this@MainActivity).apply {
                 orientation = LinearLayout.VERTICAL
                 setPadding(dp(13), 0, 0, 0)
                 addView(label(item.name, 16f, Color.WHITE, true))
@@ -112,10 +113,10 @@ class MainActivity : Activity() {
         })
         page.addView(section("WHAT THIS APP CAN AND CANNOT DO", profile.accent))
         page.addView(label(
-            "OneOS creates seven app-level visual experiences. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS, ColorOS or iOS operating systems. Without system privileges, Android does not let a normal app replace Samsung System UI, the secure lock screen, or the native notification shade. Floating panels are overlays, not system replacements.",
+            "EightOS creates eight app-level visual experiences. It does not install or contain the official NothingOS, HyperOS, PixelOS, OriginOS, OxygenOS, ColorOS, iOS or One UI operating systems. Without system privileges, Android does not let a normal app replace Samsung System UI, the secure lock screen, or the native notification shade. Floating panels are overlays, not system replacements.",
             12f, muted(), false
         ))
-        page.addView(label("ONEOS UI  •  NON-ROOT  •  SEVEN PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
+        page.addView(label("EIGHTOS  •  NON-ROOT  •  EIGHT PROFILES", 10f, 0xFF858D9A.toInt(), true).apply {
             gravity = Gravity.CENTER
             setPadding(0, dp(28), 0, 0)
         })
