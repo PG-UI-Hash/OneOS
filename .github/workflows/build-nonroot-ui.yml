@@ -1,0 +1,70 @@
+name: Build OneOS UI APK
+
+on:
+  push:
+    branches:
+      - nonroot-ui-companion
+    paths:
+      - "app-android/nonroot-ui/**"
+      - "app-android/gradle/**"
+      - "app-android/gradlew"
+      - "app-android/gradle.properties"
+      - "app-android/settings.gradle.kts"
+      - "app-android/build.gradle.kts"
+      - "app-android/gradle/libs.versions.toml"
+      - ".github/workflows/build-nonroot-ui.yml"
+  pull_request:
+    paths:
+      - "app-android/nonroot-ui/**"
+      - "app-android/gradle/**"
+      - "app-android/gradlew"
+      - "app-android/gradle.properties"
+      - "app-android/settings.gradle.kts"
+      - "app-android/build.gradle.kts"
+      - "app-android/gradle/libs.versions.toml"
+      - ".github/workflows/build-nonroot-ui.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oneos-ui-apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build non-root OneOS UI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android 37 platform
+        run: sdkmanager "platforms;android-37"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build debug APK
+        working-directory: app-android
+        run: |
+          chmod +x ./gradlew
+          ./gradlew --no-daemon :nonroot-ui:assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: OneOS-UI-debug-apk
+          path: app-android/nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk
+          if-no-files-found: error
+          retention-days: 30
