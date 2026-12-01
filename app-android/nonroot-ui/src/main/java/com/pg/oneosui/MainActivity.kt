@@ -120,6 +120,11 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER
             setPadding(0, dp(28), 0, 0)
         })
+        page.addView(label("By Pratham Tech", 9f, 0xFF68717F.toInt(), false).apply {
+            gravity = Gravity.CENTER
+            setPadding(0, dp(5), 0, 0)
+            letterSpacing = 0.04f
+        })
 
         val scroll = ScrollView(this).apply {
             isFillViewport = true
