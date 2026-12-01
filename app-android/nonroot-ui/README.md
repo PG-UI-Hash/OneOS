@@ -1,6 +1,6 @@
 # OneOS UI (non-root companion)
 
-This is the first non-root UI companion module in the PG-UI-Hash fork. It is deliberately separate from the original OneOS guest-system engine.
+A non-root companion UI module, separate from the original OneOS guest-system engine.
 
 ## Build
 
@@ -10,24 +10,34 @@ From `app-android/`:
 ./gradlew :nonroot-ui:assembleDebug
 ```
 
-APK output: `nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk`
+APK output: `nonroot-ui/build/outputs/apk/debug/nonroot-ui-debug.apk`.
 
-## Current features
+## Six selectable visual profiles
 
-- Native dark dashboard with OneOS-style accent treatment.
-- Optional notification-listener integration. The user explicitly enables it in Android Settings.
+- NothingOS-inspired: monochrome surfaces and minimal typography.
+- HyperOS-inspired: vivid blue accents and rounded surfaces.
+- PixelOS-inspired: Material-style colour treatment.
+- OriginOS-inspired: layered cards and widget-like surfaces.
+- OxygenOS-inspired: restrained contrast and clean layout.
+- ColorOS-inspired: soft purple surfaces and rounded controls.
+
+The selected profile is saved locally. The floating panel uses the active profile and can be moved by dragging its header.
+
+## Features
+
+- Six-profile selector and live profile preview.
+- Draggable floating panel with shortcuts to Android Settings pages.
+- Optional notification-listener service; access is enabled and revoked by the user in Android Settings.
 - Quick Settings tile that opens the dashboard.
-- No root shell, guest Android, boot image changes, or firmware modifications.
+- No root shell, boot image changes, or firmware modifications.
+
+## Permissions
+
+- **Display over other apps:** required only to show the floating panel. The user grants this in Android Settings.
+- **Notification access:** optional. It is not required for profile selection or the floating panel.
 
 ## Platform limits
 
-This app does not replace Samsung's privileged SystemUI on stock, non-rooted firmware. It cannot own the real status bar, lock screen, or notification shade. The dashboard and tile are ordinary Android app surfaces; notification access is user-granted and revocable.
+These are OneOS-created visual experiences inspired by the named interfaces, not official ROMs or ports. A regular non-root app cannot replace Samsung's privileged SystemUI, secure lock screen, native notification shade, or framework. The floating panel is an overlay, not a replacement for those protected components. Android Settings shortcuts open the real settings pages; they do not silently toggle protected system settings.
 
-## Next stages
-
-1. Build a home-screen launcher with configurable app shortcuts and widgets.
-2. Add a full-screen notification centre using notifications exposed through NotificationListenerService.
-3. Add a custom control dashboard using public Android intents and Quick Settings tiles where available.
-4. Add theme, wallpaper, icon and layout settings.
-
-The original OneOS module remains intact. This is a clean, independently buildable direction rather than deleting the original root-based project.
+The original root-based OneOS guest module remains intact.
