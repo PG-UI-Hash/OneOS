@@ -84,6 +84,11 @@ class LockScreenPreviewActivity : Activity() {
                 root.addView(widgetCard("LIVE WIDGET", "22°  Clear", "Layered information card", profile))
                 root.addView(widgetCard("DAILY OVERVIEW", "No events scheduled", "Widget-led lock screen concept", profile))
             }
+            "original" -> {
+                root.addView(widgetCard("NOW BAR", "Music  •  Timer  •  Connected devices", "Original Galaxy-style glanceable status", profile))
+                root.addView(widgetCard("WIDGETS", "Weather 22°  •  Calendar", "Samsung-style home and lock-screen cards", profile))
+                root.addView(widgetCard("SHORTCUTS", "Phone  •  Camera", "Classic Galaxy-inspired layout", profile))
+            }
             "oneui" -> {
                 root.addView(widgetCard("NOW BAR", "Music  •  Timer  •  Connected devices", "One UI-inspired glanceable status", profile))
                 root.addView(widgetCard("WIDGETS", "Weather 22°  •  Calendar", "Rounded Samsung-style information cards", profile))
